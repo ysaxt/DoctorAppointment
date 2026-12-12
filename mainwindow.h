@@ -14,10 +14,15 @@ class MainWindow : public QMainWindow
     Q_OBJECT
 
 public:
-    explicit MainWindow(QWidget *parent = nullptr);
-    ~MainWindow() override;
+    MainWindow(QWidget *parent = nullptr);
+    ~MainWindow();
+
+private slots:
+    void submitAppointment();
+    void clearForm();
 
 private:
     Ui::MainWindow *ui;
 };
-#endif // MAINWINDOW_H
+
+#endif
